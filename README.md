@@ -24,7 +24,7 @@ Outside of programming, I enjoy:
 - 🏗️ Building things instead of just talking about them
 - 🧪 Testing and continuous improvement
 - 📚 Learning by doing
-- 💪 Discipline — in code and outside of it
+- 💪 Discipline in code and outside of it
 - 📫 Feel free to reach out through my GitHub profile
 
 ### 🏗️ Currently building:
